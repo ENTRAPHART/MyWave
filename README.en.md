@@ -7,14 +7,14 @@
 <p align="center"><strong>Your personal music wave inside Spotify</strong></p>
 
 <p align="center">
-  <a href="https://github.com/z7413130-a11y/MyWave/archive/refs/heads/main.zip"><img alt="MyWave 0.9.9 AI Beta" src="https://img.shields.io/badge/MyWave-0.9.9%20AI%20Beta-1DB954?style=flat-square"></a>
+  <a href="https://github.com/z7413130-a11y/MyWave/releases"><img alt="MyWave 0.9.9 AI Beta" src="https://img.shields.io/badge/MyWave-0.9.9%20AI%20Beta-1DB954?style=flat-square"></a>
   <a href="./LICENSE"><img alt="MIT" src="https://img.shields.io/badge/License-MIT-1DB954?style=flat-square"></a>
   <a href="#installation"><img alt="Windows, macOS, Linux" src="https://img.shields.io/badge/Desktop-Windows%20%7C%20macOS%20%7C%20Linux-292929?style=flat-square"></a>
   <a href="https://spicetify.app/docs/customization/custom-apps"><img alt="Spicetify Custom App" src="https://img.shields.io/badge/Spicetify-Custom%20App-1DB954?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/z7413130-a11y/MyWave/archive/refs/heads/main.zip"><strong>Download ZIP</strong></a>
+  <a href="https://github.com/z7413130-a11y/MyWave/releases"><strong>Releases</strong></a>
   · <a href="#installation">Installation</a>
   · <a href="https://github.com/z7413130-a11y/MyWave/issues">Report a bug</a>
   · <a href="./README.md">Русский</a>
