@@ -28,12 +28,23 @@ MyWave adds a dedicated music wave page to Spotify desktop. Start a personalized
 
 <table>
   <tr>
-    <td width="60%" align="center"><a href="./assets/playlist-wave.png"><img src="./assets/playlist-wave.png" width="510" alt="Wave from a playlist"></a></td>
-    <td width="40%" align="center"><a href="./assets/mini-wave.png"><img src="./assets/mini-wave.png" width="340" alt="MyWave Mini in Spotify’s right panel"></a></td>
+    <td width="50%" align="center"><a href="./assets/track-wave.png"><img src="./assets/track-wave.png" width="420" alt="Wave based on a track"></a></td>
+    <td width="50%" align="center"><a href="./assets/paused-wave.png"><img src="./assets/paused-wave.png" width="420" alt="Wave paused"></a></td>
   </tr>
   <tr>
-    <td align="center">Playlist playback</td>
-    <td align="center">MyWave Mini in the right panel</td>
+    <td align="center">Wave based on a track</td>
+    <td align="center">Wave paused</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="72%" align="center"><a href="./assets/recommendations.png"><img src="./assets/recommendations.png" width="620" alt="Wave of the Day, genres, and favorite artists"></a></td>
+    <td width="28%" align="center"><a href="./assets/mini-wave.png"><img src="./assets/mini-wave.png" width="190" alt="MyWave Mini in Spotify’s right panel"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Wave of the Day, genres, and favorite artists</td>
+    <td align="center">MyWave Mini in Spotify’s right panel</td>
   </tr>
 </table>
 

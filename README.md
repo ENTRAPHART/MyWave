@@ -28,12 +28,23 @@ MyWave добавляет в настольный Spotify собственную
 
 <table>
   <tr>
-    <td width="60%" align="center"><a href="./assets/playlist-wave.png"><img src="./assets/playlist-wave.png" width="510" alt="Волна из плейлиста"></a></td>
-    <td width="40%" align="center"><a href="./assets/mini-wave.png"><img src="./assets/mini-wave.png" width="340" alt="Мини-волна в правой панели Spotify"></a></td>
+    <td width="50%" align="center"><a href="./assets/track-wave.png"><img src="./assets/track-wave.png" width="420" alt="Волна по треку"></a></td>
+    <td width="50%" align="center"><a href="./assets/paused-wave.png"><img src="./assets/paused-wave.png" width="420" alt="Волна на паузе"></a></td>
   </tr>
   <tr>
-    <td align="center">Воспроизведение плейлиста</td>
-    <td align="center">Мини-волна в правой панели</td>
+    <td align="center">Волна по треку</td>
+    <td align="center">Волна на паузе</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="72%" align="center"><a href="./assets/recommendations.png"><img src="./assets/recommendations.png" width="620" alt="Волна дня, жанры и любимые исполнители"></a></td>
+    <td width="28%" align="center"><a href="./assets/mini-wave.png"><img src="./assets/mini-wave.png" width="190" alt="Мини-волна в правой панели Spotify"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Волна дня, жанры и любимые исполнители</td>
+    <td align="center">Мини-волна в правой панели Spotify</td>
   </tr>
 </table>
 
